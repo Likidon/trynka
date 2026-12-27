@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { supabase } from "./lib/supabase";
-import "./app.css";
+import "./App.css";
 
 const SUITS = {
   "♠": "black",
