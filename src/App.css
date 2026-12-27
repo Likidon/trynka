@@ -1,0 +1,4696 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Oswald:wght@400;500;600;700&display=swap');
+
+:root {
+  font-family: 'Manrope', sans-serif;
+  color: #f4f4ed;
+  background: #10120f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 70% 45%, #1c291d 0%, transparent 48%),
+    #10120f;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.app {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.topbar {
+  height: 88px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+
+.logo-mark {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  background: #c6f36b;
+  color: #10120f;
+  border-radius: 9px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 23px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #9a9d91;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.online-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #b8ef61;
+  box-shadow: 0 0 12px #b8ef61;
+}
+
+.home {
+  max-width: 1250px;
+  min-height: calc(100vh - 88px);
+  margin: auto;
+  padding: 100px 8% 35px;
+  position: relative;
+}
+
+.hero {
+  position: relative;
+  z-index: 2;
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: #b8e96c;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(65px, 9vw, 112px);
+  font-weight: 600;
+  line-height: .98;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  color: #c6f36b;
+}
+
+.hero p {
+  color: #9a9d91;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 390px;
+  margin-top: 28px;
+}
+
+.actions {
+  display: flex;
+  gap: 13px;
+  margin-top: 35px;
+  flex-wrap: wrap;
+}
+
+.primary-btn,
+.secondary-btn {
+  height: 55px;
+  padding: 0 25px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  transition: .2s;
+}
+
+.primary-btn {
+  background: #c6f36b;
+  color: #14180f;
+  border: 1px solid #c6f36b;
+}
+
+.primary-btn span {
+  margin-left: 15px;
+  font-size: 17px;
+}
+
+.primary-btn:hover {
+  background: #d9ff91;
+  transform: translateY(-2px);
+}
+
+.secondary-btn {
+  background: #ffffff08;
+  border: 1px solid #ffffff25;
+  color: #f4f4ed;
+}
+
+.secondary-btn:hover {
+  background: #ffffff15;
+}
+
+.playing-cards {
+  position: absolute;
+  right: 9%;
+  top: 175px;
+  width: 360px;
+  height: 350px;
+}
+
+.playing-card {
+  position: absolute;
+  width: 155px;
+  height: 225px;
+  background: #f4f1e8;
+  color: #181a16;
+  border-radius: 12px;
+  padding: 17px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 47px;
+  font-weight: 600;
+  box-shadow: 0 25px 60px #0009;
+  border: 1px solid #ffffff;
+}
+
+.playing-card span {
+  display: block;
+  font-size: 35px;
+}
+
+.card-one {
+  left: 0;
+  top: 45px;
+  transform: rotate(-16deg);
+}
+
+.card-one span,
+.card-two span {
+  color: #c53c38;
+}
+
+.card-two {
+  left: 105px;
+  top: 5px;
+  transform: rotate(8deg);
+}
+
+.card-three {
+  left: 205px;
+  top: 55px;
+  transform: rotate(20deg);
+  background: #c6f36b;
+}
+
+.bottom-info {
+  position: absolute;
+  bottom: 35px;
+  left: 8%;
+  display: flex;
+  gap: 15px;
+  color: #666b60;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.subpage {
+  max-width: 1100px;
+  margin: auto;
+  padding: 70px 8%;
+}
+
+.back-btn {
+  background: transparent;
+  border: 0;
+  color: #c6f36b;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 45px;
+}
+
+.subpage h1 {
+  font-size: clamp(45px, 7vw, 75px);
+}
+
+.subpage p {
+  color: #9a9d91;
+  margin-top: 20px;
+}
+
+@media (max-width: 850px) {
+  .playing-cards {
+    opacity: .22;
+    right: -70px;
+    top: 200px;
+    transform: scale(.8);
+  }
+
+  .hero {
+    max-width: 100%;
+  }
+
+  .home {
+    padding-top: 85px;
+  }
+}
+
+@media (max-width: 500px) {
+  .topbar {
+    padding: 0 6%;
+  }
+
+  .home {
+    padding: 75px 6% 80px;
+  }
+
+  h1 {
+    font-size: 65px;
+  }
+
+  .bottom-info {
+    left: 6%;
+    gap: 7px;
+    font-size: 7px;
+  }
+
+  .playing-cards {
+    right: -160px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+}
+
+.setup-panel {
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #191d17;
+  border: 1px solid #ffffff18;
+  border-radius: 12px;
+}
+
+.setup-panel h1 {
+  font-size: 48px;
+}
+
+.setup-panel p {
+  color: #9a9d91;
+  line-height: 1.7;
+  margin: 15px 0 28px;
+}
+
+.setup-panel label {
+  display: block;
+  color: #aeb2a5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin: 22px 0 9px;
+}
+
+.setup-panel input,
+.setup-panel select {
+  width: 100%;
+  height: 48px;
+  padding: 0 14px;
+  color: #f4f4ed;
+  background: #10120f;
+  border: 1px solid #ffffff25;
+  border-radius: 5px;
+  outline: none;
+  font: inherit;
+}
+
+.setup-panel input:focus,
+.setup-panel select:focus {
+  border-color: #c6f36b;
+}
+
+.setup-panel select option {
+  background: #191d17;
+}
+
+.create-submit {
+  width: 100%;
+  margin-top: 28px;
+}
+
+.create-submit:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+.error-message {
+  margin-top: 18px;
+  color: #ff8585;
+  font-size: 13px;
+}
+
+.room-code {
+  padding: 25px;
+  margin: 25px 0;
+  text-align: center;
+  background: #10120f;
+  border: 1px dashed #c6f36b;
+  border-radius: 8px;
+  color: #c6f36b;
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: 8px;
+}
+
+@media (max-width: 500px) {
+  .setup-panel {
+    padding: 22px;
+  }
+
+  .setup-panel h1 {
+    font-size: 38px;
+  }
+}
+
+.lobby-panel {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 35px;
+  background: #191d17;
+  border: 1px solid #ffffff18;
+  border-radius: 12px;
+}
+
+.lobby-panel h1 {
+  font-size: clamp(38px, 6vw, 60px);
+}
+
+.lobby-code {
+  margin: 30px 0;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+  background: #10120f;
+  border: 1px solid #c6f36b50;
+  border-radius: 8px;
+}
+
+.lobby-code span {
+  width: 100%;
+  color: #9a9d91;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.lobby-code strong {
+  color: #c6f36b;
+  font-size: 32px;
+  letter-spacing: 6px;
+}
+
+.players-heading {
+  display: flex;
+  justify-content: space-between;
+  margin: 35px 0 15px;
+  color: #aeb2a5;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.players-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.player-row,
+.empty-seat {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 15px;
+  background: #10120f;
+  border: 1px solid #ffffff12;
+  border-radius: 7px;
+}
+
+.player-avatar {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  background: #c6f36b;
+  color: #10120f;
+  border-radius: 8px;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.player-details {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.player-details strong {
+  font-size: 13px;
+}
+
+.player-details span {
+  color: #777d70;
+  font-size: 10px;
+}
+
+.player-balance {
+  color: #c6f36b;
+  font-size: 13px;
+}
+
+.empty-seat {
+  color: #62685d;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.empty-seat span {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px dashed #ffffff30;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.waiting-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  color: #c6f36b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.lobby-hint {
+  margin-top: 15px;
+  color: #777d70;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+@media (max-width: 500px) {
+  .lobby-panel {
+    padding: 20px;
+  }
+
+  .lobby-code strong {
+    font-size: 25px;
+  }
+}
+
+.game-panel {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #191d17;
+  border: 1px solid #ffffff18;
+  border-radius: 12px;
+}
+
+.game-panel h1 {
+  font-size: clamp(38px, 6vw, 60px);
+}
+
+.game-panel h2 {
+  margin-top: 35px;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.game-pot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 25px 0;
+  padding: 20px;
+  background: #10120f;
+  border-radius: 8px;
+}
+
+.game-pot span,
+.game-table-label {
+  color: #92988a;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.game-pot strong {
+  color: #c6f36b;
+  font-size: 30px;
+}
+
+.game-table {
+  min-height: 220px;
+  padding: 25px;
+  background: #263d2b;
+  border: 8px solid #4b3828;
+  border-radius: 120px;
+  text-align: center;
+}
+
+.opponents {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.opponent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: white;
+  font-size: 12px;
+}
+
+.opponent-avatar {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  background: #c6f36b;
+  color: #10120f;
+  border-radius: 50%;
+  font-weight: 800;
+}
+
+.opponent span {
+  color: #c1c9b9;
+  font-size: 10px;
+}
+
+.hidden-cards {
+  display: flex;
+  margin-top: 5px;
+}
+
+.hidden-cards span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 34px;
+  margin-left: -5px;
+  background: #202c40;
+  border: 1px solid #ffffff50;
+  border-radius: 4px;
+  color: white;
+}
+
+.my-hand {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.hand-card {
+  position: relative;
+  width: 110px;
+  height: 155px;
+  padding: 10px;
+  background: #f7f5ed;
+  border-radius: 9px;
+  color: #171717;
+  box-shadow: 0 8px 20px #0005;
+}
+
+.hand-card.red {
+  color: #d52d36;
+}
+
+.card-corner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.card-corner span {
+  font-size: 17px;
+}
+
+.card-center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  font-size: 48px;
+}
+
+.card-corner.bottom {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  transform: rotate(180deg);
+}
+
+.game-status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+  color: #c6f36b;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 500px) {
+  .game-panel {
+    padding: 18px;
+  }
+
+  .game-table {
+    border-radius: 35px;
+    border-width: 5px;
+    padding: 15px;
+  }
+
+  .hand-card {
+    width: 85px;
+    height: 125px;
+  }
+}
+/* Общий блок игровых действий */
+.game-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Компактная ХОДУ */
+.hod-controls {
+  max-width: 480px;
+  margin: 12px auto;
+  padding: 12px;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+/* Кнопки ХОДУ */
+.hod-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.hod-actions button {
+  flex: 1;
+  min-width: 0;
+  padding: 12px 8px;
+  font-size: 13px;
+}
+
+/* Выбор множителя */
+.hod-multipliers {
+  display: flex;
+  gap: 8px;
+}
+
+.hod-multipliers button {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 4px;
+}
+
+/* Обычные ставки — более просторный блок */
+.betting-controls {
+  margin-top: 24px;
+  padding: 22px;
+  gap: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.betting-controls input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  font-size: 18px;
+}
+/* Экран свары */
+
+.swara-result {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.swara-pot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 20px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.swara-pot span {
+  font-size: 12px;
+  opacity: 0.65;
+}
+
+.swara-pot strong {
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.swara-scores {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.swara-player-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 15px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.swara-player-row span {
+  opacity: 0.75;
+  font-size: 13px;
+}
+
+/* =================================
+   PREMIUM POKER TABLE
+================================= */
+
+.game-table.poker-table {
+  position: relative;
+  width: 100%;
+  min-height: 540px;
+  margin: 25px auto;
+  padding: 0;
+  overflow: hidden;
+
+  border: 13px solid #68472f;
+  border-radius: 48% / 38%;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      #24744b 0%,
+      #145638 48%,
+      #0b3827 100%
+    );
+
+  box-shadow:
+    inset 0 0 0 3px #c8a66b55,
+    inset 0 0 45px #031c1199,
+    0 18px 45px #0008;
+}
+
+.game-table.poker-table::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 2px solid #d9bc8055;
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.game-table.poker-table .game-table-label {
+  position: absolute;
+  top: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #d9c69d;
+  font-size: 10px;
+  letter-spacing: 4px;
+  white-space: nowrap;
+  z-index: 1;
+}
+
+/* Центральная часть стола */
+
+.table-center {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+
+  color: #f4ead0;
+  text-align: center;
+}
+
+.table-center-kicker {
+  color: #d2c6a5;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.table-center strong {
+  font-family: 'Oswald', sans-serif;
+  font-size: clamp(30px, 5vw, 48px);
+  color: #e5ce91;
+  text-shadow: 0 4px 15px #0008;
+}
+
+.table-center-caption {
+  color: #b5c9a6;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* Карточка игрока */
+
+.opponent-seat {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+
+  width: clamp(115px, 16%, 145px);
+  min-height: 112px;
+  padding: 10px 8px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+
+  background: linear-gradient(145deg, #242b27, #111915);
+  border: 1px solid #ffffff25;
+  border-radius: 13px;
+
+  color: #f5f1e7;
+  text-align: center;
+
+  box-shadow: 0 8px 20px #0007;
+  transition: .25s;
+}
+
+.opponent-seat.is-me {
+  border-color: #c6f36b;
+  box-shadow:
+    0 0 0 2px #c6f36b22,
+    0 8px 25px #0008;
+}
+
+.opponent-seat.is-current {
+  border-color: #e7c77d;
+  box-shadow:
+    0 0 0 2px #e7c77d55,
+    0 0 25px #e7c77d55;
+  z-index: 3;
+}
+
+.opponent-seat.is-folded,
+.opponent-seat.is-inactive {
+  opacity: .45;
+  filter: grayscale(.8);
+}
+
+/* Аватар */
+
+.opponent-seat .opponent-avatar {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+
+  display: grid;
+  place-items: center;
+
+  border-radius: 50%;
+  background: linear-gradient(145deg, #d5f78c, #89b947);
+  color: #182214;
+
+  font-size: 15px;
+  font-weight: 800;
+  box-shadow: 0 3px 10px #0005;
+}
+
+.opponent-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+}
+
+.opponent-name {
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.opponent-position {
+  color: #9da99e;
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.opponent-stack {
+  color: #d9e9bf;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.opponent-stack span {
+  margin-left: 4px;
+  color: #8e9a8b;
+  font-size: 8px;
+}
+
+.opponent-bet {
+  color: #d7c18e;
+  font-size: 9px;
+}
+
+.current-turn-badge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: #c6f36b;
+  color: #17200f;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.opponent-status {
+  color: #ff9696;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+/* Закрытые карты соперников */
+
+.opponent-cards {
+  display: flex;
+  justify-content: center;
+  margin-top: 3px;
+}
+
+.opponent-cards > span {
+  width: 19px;
+  height: 27px;
+  margin-left: -4px;
+
+  display: grid;
+  place-items: center;
+
+  background: linear-gradient(145deg, #324d68, #17293c);
+  border: 1px solid #c7d3df88;
+  border-radius: 4px;
+
+  color: #d9e5ed;
+  font-size: 11px;
+}
+
+/* Адаптация */
+
+@media (max-width: 600px) {
+  .game-table.poker-table {
+    min-height: 460px;
+    border-width: 8px;
+    border-radius: 42% / 27%;
+  }
+
+  .game-table.poker-table::before {
+    inset: 7px;
+  }
+
+  .opponent-seat {
+    width: 105px;
+    min-height: 96px;
+    padding: 7px 5px;
+    gap: 3px;
+    border-radius: 9px;
+  }
+
+  .opponent-seat .opponent-avatar {
+    width: 27px;
+    height: 27px;
+    font-size: 12px;
+  }
+
+  .opponent-name {
+    font-size: 9px;
+  }
+
+  .opponent-stack {
+    font-size: 11px;
+  }
+
+  .opponent-bet {
+    font-size: 8px;
+  }
+
+  .game-table.poker-table .game-table-label {
+    top: 18px;
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .table-center strong {
+    font-size: 30px;
+  }
+}
+
+/* =================================
+   POKER TABLE — PROPORTIONS UPDATE
+================================= */
+
+/* Расширяем игровую область */
+.subpage {
+  max-width: 1400px;
+}
+
+.game-panel {
+  max-width: 1200px;
+  padding: 28px;
+}
+
+/* Убираем надпись, которую закрывают игроки */
+.game-table.poker-table .game-table-label {
+  display: none;
+}
+
+/* Увеличиваем стол */
+.game-table.poker-table {
+  width: 100%;
+  min-height: 650px;
+  margin: 25px auto;
+  border-width: 12px;
+  border-radius: 48% / 38%;
+}
+
+/* Центральная область */
+.table-center {
+  z-index: 1;
+  gap: 9px;
+}
+
+.table-center strong {
+  font-size: clamp(38px, 5vw, 54px);
+}
+
+/* Делаем карточки игроков компактнее */
+.opponent-seat {
+  width: clamp(105px, 13%, 145px);
+  min-height: 100px;
+  padding: 8px 6px;
+  gap: 4px;
+  border-radius: 11px;
+}
+
+/* Уменьшаем надписи */
+.opponent-name {
+  font-size: 10px;
+}
+
+.opponent-position {
+  font-size: 8px;
+}
+
+.opponent-stack {
+  font-size: 12px;
+}
+
+.opponent-bet {
+  font-size: 8px;
+}
+
+/* Меньше аватары */
+.opponent-seat .opponent-avatar {
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+}
+
+/* Компактнее закрытые карты */
+.opponent-cards > span {
+  width: 17px;
+  height: 24px;
+  font-size: 9px;
+}
+
+/* Мобильные устройства */
+@media (max-width: 600px) {
+  .subpage {
+    padding: 35px 4%;
+  }
+
+  .game-panel {
+    padding: 14px;
+  }
+
+  .game-table.poker-table {
+    min-height: 500px;
+    border-width: 7px;
+  }
+
+  .opponent-seat {
+    width: 94px;
+    min-height: 88px;
+    padding: 6px 4px;
+  }
+
+  .opponent-seat .opponent-avatar {
+    width: 25px;
+    height: 25px;
+    font-size: 11px;
+  }
+
+  .opponent-name {
+    font-size: 8px;
+  }
+
+  .opponent-stack {
+    font-size: 10px;
+  }
+
+  .opponent-bet {
+    font-size: 7px;
+  }
+
+  .table-center strong {
+    font-size: 30px;
+  }
+}
+
+/* ======================================
+   TRYNKA — FULL SCREEN GAME LAYOUT
+====================================== */
+
+@media (min-width: 900px) {
+
+  /* Верхняя панель */
+  .topbar {
+    height: 64px;
+    padding: 0 4%;
+  }
+
+  /* Убираем большие отступы страницы */
+  .subpage {
+    max-width: 1600px;
+    height: calc(100vh - 64px);
+    padding: 8px 16px;
+    margin: 0 auto;
+  }
+
+  /* Основная сетка */
+  .game-panel {
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    min-height: 0;
+    padding: 14px 18px;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 310px;
+    grid-template-rows: auto auto auto minmax(0, 1fr);
+
+    grid-template-areas:
+      "eyebrow exit"
+      "title title"
+      "info info"
+      "table controls";
+
+    gap: 8px 18px;
+    overflow: hidden;
+  }
+
+  .game-panel > .eyebrow {
+    grid-area: eyebrow;
+    margin: 0;
+    align-self: center;
+  }
+
+  .game-panel > h1 {
+    grid-area: title;
+    font-size: 38px;
+    line-height: 1;
+    margin: 0;
+  }
+
+  .game-panel > button.secondary-btn {
+    grid-area: exit;
+    justify-self: end;
+    align-self: center;
+    height: 38px;
+    padding: 0 16px;
+  }
+
+  /* Банк уже находится в центре стола */
+  .game-panel > .game-pot {
+    display: none;
+  }
+
+  /* Информация о раздаче */
+  .game-panel > .game-info {
+    grid-area: info;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 35px;
+
+    margin: 0;
+    padding: 9px 14px;
+
+    background: #101b14;
+    border: 1px solid #ffffff12;
+    border-radius: 9px;
+  }
+
+  .game-info > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .game-info span {
+    color: #92988a;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .game-info strong {
+    color: #c6f36b;
+    font-size: 13px;
+  }
+
+  /* Большой стол слева */
+  .game-panel > .game-table.poker-table {
+    grid-area: table;
+
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+
+    align-self: stretch;
+  }
+
+  /* Карты и действия справа */
+  .game-panel > .game-bottom-layout {
+    grid-area: controls;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    padding: 8px 5px 8px 0;
+  }
+
+  .my-cards-panel {
+    flex-shrink: 0;
+    padding: 12px;
+
+    background: #101b14;
+    border: 1px solid #ffffff15;
+    border-radius: 12px;
+  }
+
+  .my-cards-panel h2 {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .my-hand {
+    gap: 8px;
+    margin: 12px 0;
+  }
+
+  .hand-card {
+    width: 66px;
+    height: 94px;
+    padding: 7px;
+    border-radius: 7px;
+  }
+
+  .hand-card .card-corner {
+    font-size: 15px;
+  }
+
+  .hand-card .card-corner span {
+    font-size: 12px;
+  }
+
+  .hand-card .card-center {
+    font-size: 32px;
+  }
+
+  .hand-card .card-corner.bottom {
+    right: 7px;
+    bottom: 7px;
+  }
+
+  .my-balance {
+    font-size: 11px;
+  }
+
+  .my-balance strong {
+    color: #c6f36b;
+  }
+
+  /* Панель игровых действий */
+  .game-actions-panel {
+    min-height: 0;
+    flex: 1;
+  }
+
+  .game-status {
+    margin-top: 4px;
+    margin-bottom: 8px;
+  }
+
+  .game-controls {
+    gap: 9px;
+  }
+
+  .hod-controls,
+  .betting-controls {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 12px;
+    gap: 9px;
+    border-radius: 12px;
+  }
+
+  .game-controls label {
+    font-size: 10px;
+  }
+
+  .game-controls button {
+    min-height: 40px;
+    height: auto;
+    padding: 10px;
+    font-size: 10px;
+  }
+
+  .game-controls input {
+    padding: 10px;
+    font-size: 15px;
+  }
+
+  .hod-multipliers {
+    gap: 5px;
+  }
+
+  .hod-multipliers button {
+    padding: 8px 3px;
+  }
+
+  .hod-actions button {
+    font-size: 10px;
+  }
+
+  /* Свара также помещается в правую панель */
+  .swara-result {
+    padding: 12px;
+    gap: 9px;
+  }
+
+  .swara-pot {
+    padding: 12px;
+  }
+
+  .swara-pot strong {
+    font-size: 25px;
+  }
+
+  .swara-scores {
+    gap: 5px;
+  }
+
+  .swara-player-row {
+    padding: 8px;
+    font-size: 11px;
+  }
+}
+
+/* Небольшие ноутбуки */
+@media (min-width: 900px) and (max-height: 800px) {
+  .game-panel {
+    padding: 8px 14px;
+    gap: 5px 14px;
+  }
+
+  .game-panel > h1 {
+    font-size: 30px;
+  }
+
+  .game-info {
+    padding: 6px 10px !important;
+  }
+
+  .game-table.poker-table {
+    border-width: 8px;
+  }
+
+  .my-cards-panel {
+    padding: 8px;
+  }
+
+  .hand-card {
+    width: 56px;
+    height: 80px;
+  }
+
+  .game-controls button {
+    min-height: 34px;
+    padding: 7px;
+  }
+}
+
+/* =================================
+   PREMIUM PLAYING CARDS
+================================= */
+
+.premium-card {
+  position: relative;
+  padding: 5px;
+  overflow: hidden;
+  flex-shrink: 0;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f5f3e9 60%,
+    #e9e5d8
+  );
+
+  border: 1px solid #ffffff;
+  border-radius: 9px;
+
+  box-shadow:
+    0 8px 18px #0005,
+    0 2px 4px #0003;
+
+  transition:
+    transform .22s ease,
+    box-shadow .22s ease;
+}
+
+.premium-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 25px #0007;
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border: 1px solid #d8d4c9;
+  border-radius: 5px;
+}
+
+.premium-card.red {
+  color: #c62835;
+}
+
+.premium-card.black {
+  color: #171b20;
+}
+
+.premium-card .card-corner {
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-family: 'Oswald', sans-serif;
+  line-height: .95;
+}
+
+.premium-card .card-corner strong {
+  font-size: 19px;
+}
+
+.premium-card .card-corner span {
+  font-size: 15px;
+  margin-top: 2px;
+}
+
+.premium-card .card-corner.bottom {
+  top: auto;
+  left: auto;
+  right: 6px;
+  bottom: 5px;
+  transform: rotate(180deg);
+}
+
+.premium-card .card-center {
+  position: absolute;
+  inset: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-main-suit {
+  font-size: 47px;
+  line-height: 1;
+  text-shadow: 0 1px 1px #0001;
+}
+
+.card-mini-suit {
+  position: absolute;
+  right: 10px;
+  bottom: 20px;
+  font-size: 15px;
+  opacity: .8;
+}
+
+.joker-tag {
+  position: absolute;
+  top: 7px;
+  right: 5px;
+  z-index: 3;
+
+  padding: 3px 5px;
+  border-radius: 3px;
+
+  background: #c6f36b;
+  color: #192313;
+
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: .5px;
+}
+
+/* Компактные карты на небольших экранах */
+
+@media (max-width: 900px) {
+  .premium-card {
+    width: 66px;
+    height: 94px;
+  }
+
+  .card-main-suit {
+    font-size: 34px;
+  }
+
+  .premium-card .card-corner strong {
+    font-size: 15px;
+  }
+
+  .premium-card .card-corner span {
+    font-size: 12px;
+  }
+}
+
+/* =================================
+   POKER CHIPS
+================================= */
+
+.pot-chip-stacks {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 9px;
+  height: 55px;
+  margin: 5px 0;
+}
+
+.pot-chip-stack {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  filter: drop-shadow(0 4px 3px #0007);
+}
+
+.poker-chip {
+  display: block;
+  width: 39px;
+  height: 12px;
+  margin-top: -5px;
+  border: 2px dashed rgba(255,255,255,.8);
+  border-radius: 50%;
+  box-shadow:
+    inset 0 2px 2px #ffffff55,
+    0 2px 2px #0008;
+}
+
+.stack-green .poker-chip {
+  background: linear-gradient(90deg, #174b30, #61b879, #174b30);
+  border-color: #b6e1a9;
+}
+
+.stack-red .poker-chip {
+  background: linear-gradient(90deg, #811e2b, #e35a53, #811e2b);
+  border-color: #ffc2a8;
+}
+
+.stack-gold .poker-chip {
+  background: linear-gradient(90deg, #80602c, #e4c36e, #80602c);
+  border-color: #fff0bd;
+}
+
+.poker-chip {
+  animation: chipAppear .35s ease both;
+}
+
+@keyframes chipAppear {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =================================
+   PLAYER POKER CHIPS
+================================= */
+
+.opponent-stack-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.player-chip-stacks {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 25px;
+  transition: filter .25s ease;
+}
+
+.player-chip-pile {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 1px;
+}
+
+.player-chip-pile span {
+  display: block;
+  width: 17px;
+  height: 6px;
+  border-radius: 50%;
+  border: 1px dashed #ffffffbd;
+  box-shadow: 0 1px 2px #0009;
+}
+
+.player-chip-pile.green span {
+  background: linear-gradient(90deg, #176337, #68c782, #176337);
+}
+
+.player-chip-pile.red span {
+  background: linear-gradient(90deg, #8b2029, #ed625c, #8b2029);
+}
+
+.player-chip-pile.gold span {
+  background: linear-gradient(90deg, #88652b, #e6c36d, #88652b);
+}
+
+/* Подсветка игрока, сделавшего ставку */
+
+.player-chip-stacks.has-bet {
+  filter:
+    drop-shadow(0 0 4px #e5c66a)
+    drop-shadow(0 0 7px #e5c66a55);
+  animation: playerChipPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes playerChipPulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .7;
+  }
+}
+
+@media (max-width: 600px) {
+  .player-chip-pile span {
+    width: 13px;
+    height: 5px;
+  }
+
+  .opponent-stack-row {
+    gap: 5px;
+  }
+}
+/* Компактное расположение фишек игроков */
+
+.opponent-stack-row {
+  flex-direction: column;
+  gap: 3px;
+  width: 100%;
+}
+
+.opponent-stack {
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.player-chip-stacks {
+  height: 18px;
+  gap: 3px;
+  justify-content: center;
+}
+
+.player-chip-pile {
+  gap: 0;
+}
+
+.player-chip-pile span {
+  width: 12px;
+  height: 5px;
+  margin-top: -1px;
+}
+
+.opponent-seat {
+  overflow: hidden;
+}
+
+/* PREMIUM CASINO CHIPS */
+
+.premium-pot-stacks {
+  height: 58px;
+  min-width: 175px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 13px;
+}
+
+.premium-chip-stack {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  filter: drop-shadow(0 4px 3px #0009);
+}
+
+.premium-pot-chip {
+  position: relative;
+  display: block;
+  flex-shrink: 0;
+  width: 47px;
+  height: 15px;
+  margin-top: -5px;
+  border-radius: 50%;
+
+  border: 2px solid #f1e5c7;
+
+  box-shadow:
+    inset 0 2px 3px #ffffff75,
+    inset 0 -3px 3px #0005,
+    0 2px 3px #0009;
+}
+
+.premium-pot-chip::before {
+  content: "";
+  position: absolute;
+  inset: 2px 5px;
+  border: 1px dashed #ffffffb5;
+  border-radius: 50%;
+}
+
+.premium-pot-chip::after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 4px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #ffffff55;
+}
+
+.premium-chip-stack.green .premium-pot-chip {
+  background: radial-gradient(
+    ellipse at 50% 25%,
+    #78d994,
+    #299459 55%,
+    #10512e
+  );
+  border-color: #c4edc5;
+}
+
+.premium-chip-stack.red .premium-pot-chip {
+  background: radial-gradient(
+    ellipse at 50% 25%,
+    #ff8880,
+    #d43c45 55%,
+    #791c29
+  );
+  border-color: #ffd0bd;
+}
+
+.premium-chip-stack.gold .premium-pot-chip {
+  background: radial-gradient(
+    ellipse at 50% 25%,
+    #ffe7a0,
+    #d4a83e 55%,
+    #79531c
+  );
+  border-color: #fff0bd;
+}
+
+.premium-chip-stack .premium-pot-chip {
+  animation: premiumChipAppear .4s ease both;
+}
+
+@keyframes premiumChipAppear {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(.85);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+/* ЛЕТЯЩИЕ ПОКЕРНЫЕ ФИШКИ */
+
+.chip-flight {
+  position: fixed;
+  z-index: 99999;
+
+  width: 27px;
+  height: 10px;
+
+  border-radius: 50%;
+  border: 2px dashed #e8e4cf;
+
+  background: linear-gradient(
+    90deg,
+    #176337,
+    #70d18b,
+    #176337
+  );
+
+  box-shadow:
+    inset 0 2px 3px #ffffff80,
+    0 3px 7px #0009;
+
+  pointer-events: none;
+
+  transform: translate(-50%, -50%);
+
+  animation: chipFlight 850ms
+    cubic-bezier(.2,.7,.3,1) forwards;
+}
+
+@keyframes chipFlight {
+  0% {
+    transform: translate(-50%, -50%) scale(1) rotate(0);
+    opacity: 1;
+  }
+
+  100% {
+    transform:
+      translate(
+        calc(-50% + var(--chip-dx)),
+        calc(-50% + var(--chip-dy))
+      )
+      scale(.45)
+      rotate(360deg);
+
+    opacity: .15;
+  }
+}
+
+/* ==========================================
+   TRYNKA — MOBILE RESPONSIVE VERSION
+========================================== */
+
+@media (max-width: 899px) {
+
+  .app {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  .topbar {
+    height: 58px;
+    padding: 0 16px;
+  }
+
+  .subpage {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 20px 12px 35px;
+  }
+
+  .game-panel {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 16px 12px;
+    overflow: visible;
+  }
+
+  .game-panel > .eyebrow {
+    margin-bottom: 12px;
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .game-panel > h1 {
+    font-size: clamp(32px, 7vw, 48px);
+    line-height: 1;
+  }
+
+  .game-panel > .game-pot {
+    display: none;
+  }
+
+  /* Информация о раздаче */
+
+  .game-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+    margin: 14px 0;
+  }
+
+  .game-info > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    padding: 10px 4px;
+    background: #101b14;
+    border: 1px solid #ffffff12;
+    border-radius: 8px;
+    min-width: 0;
+  }
+
+  .game-info span {
+    font-size: 8px;
+    text-align: center;
+  }
+
+  .game-info strong {
+    font-size: 12px;
+  }
+
+  /* Игровой стол */
+
+  .game-table.poker-table {
+    width: 100%;
+    min-height: clamp(390px, 115vw, 480px);
+    margin: 14px auto;
+    padding: 0;
+    border-width: 7px;
+    border-radius: 42% / 28%;
+  }
+
+  /* Игроки вокруг стола */
+
+  .opponent-seat {
+    width: clamp(76px, 23vw, 100px);
+    min-height: 84px;
+    padding: 6px 4px;
+    gap: 3px;
+    border-radius: 9px;
+  }
+
+  .opponent-seat .opponent-avatar {
+    width: 26px;
+    height: 26px;
+    font-size: 11px;
+  }
+
+  .opponent-name {
+    font-size: 8px;
+  }
+
+  .opponent-position {
+    font-size: 7px;
+  }
+
+  .opponent-stack {
+    font-size: 10px;
+  }
+
+  .opponent-bet {
+    font-size: 7px;
+  }
+
+  .opponent-stack-row {
+    gap: 3px;
+  }
+
+  .player-chip-stacks {
+    height: 15px;
+    gap: 2px;
+  }
+
+  .player-chip-pile span {
+    width: 10px;
+    height: 4px;
+  }
+
+  .opponent-cards > span {
+  width: 14px;
+  height: 20px;
+  font-size: 9px;
+}
+
+  /* Центральный банк */
+
+  .table-center {
+    gap: 5px;
+  }
+
+  .table-center-kicker {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .table-center strong {
+    font-size: clamp(27px, 7vw, 36px);
+  }
+
+  .premium-pot-stacks {
+    min-width: 125px;
+    height: 45px;
+    gap: 7px;
+  }
+
+  .premium-pot-chip {
+    width: 35px;
+    height: 11px;
+  }
+
+  /* Нижняя панель */
+
+  .game-bottom-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 12px;
+    margin-top: 12px;
+    min-width: 0;
+  }
+
+  .my-cards-panel {
+    width: 100%;
+    padding: 14px;
+    background: #101b14;
+    border: 1px solid #ffffff15;
+    border-radius: 12px;
+  }
+
+  .my-cards-panel h2 {
+    margin: 0;
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .my-hand {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 13px 0;
+  }
+
+  .hand-card,
+  .premium-card {
+    width: clamp(64px, 18vw, 80px);
+    height: clamp(92px, 26vw, 115px);
+  }
+
+  .my-balance {
+    text-align: center;
+    font-size: 11px;
+  }
+
+  .game-actions-panel {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .game-status {
+    margin: 10px 0;
+  }
+
+  /* Кнопки управления */
+
+  .game-controls {
+    width: 100%;
+    max-width: none;
+    gap: 10px;
+  }
+
+  .hod-controls,
+  .betting-controls {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 14px;
+    gap: 11px;
+    border-radius: 12px;
+  }
+
+  .game-controls input {
+    width: 100%;
+    min-height: 46px;
+    font-size: 16px;
+  }
+
+  .game-controls button {
+    min-height: 46px;
+    height: auto;
+    padding: 12px;
+    font-size: 11px;
+  }
+
+  .hod-multipliers {
+    display: flex;
+    gap: 6px;
+  }
+
+  .hod-multipliers button {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 3px;
+  }
+
+  .hod-actions {
+    display: flex;
+    gap: 8px;
+  }
+
+  .hod-actions button {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 5px;
+  }
+
+  .game-result,
+  .swara-result {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+  }
+
+  .swara-player-row {
+    flex-wrap: wrap;
+  }
+}
+
+/* ==========================================
+   SMALL PHONES
+========================================== */
+
+@media (max-width: 500px) {
+
+  .topbar {
+    padding: 0 12px;
+  }
+
+  .subpage {
+    padding: 14px 9px 25px;
+  }
+
+  .game-panel {
+    padding: 13px 9px;
+  }
+
+  .game-panel > h1 {
+    font-size: 34px;
+  }
+
+  .game-table.poker-table {
+    min-height: clamp(370px, 120vw, 440px);
+    border-width: 6px;
+  }
+
+  .opponent-seat {
+    width: clamp(70px, 22vw, 86px);
+    min-height: 80px;
+    padding: 5px 3px;
+  }
+
+  .opponent-name {
+    font-size: 8px;
+  }
+
+  .opponent-stack {
+    font-size: 9px;
+  }
+
+  .opponent-bet {
+    font-size: 7px;
+  }
+
+  .table-center strong {
+    font-size: 28px;
+  }
+
+  .premium-pot-stacks {
+    transform: scale(.9);
+  }
+
+  .game-bottom-layout {
+    gap: 10px;
+  }
+
+  .my-cards-panel {
+    padding: 11px;
+  }
+
+  .hand-card,
+  .premium-card {
+    width: 65px;
+    height: 94px;
+  }
+
+  .game-controls button {
+    min-height: 44px;
+  }
+}
+
+/* ==========================================
+   MOBILE — FIT GAME INTO ONE SCREEN
+========================================== */
+
+@media (max-width: 600px) {
+
+  /* Фиксируем высоту игрового экрана */
+  .app:has(.game-panel) {
+    height: 100dvh;
+    overflow: hidden;
+  }
+
+  .app:has(.game-panel) .topbar {
+    height: 46px;
+    min-height: 46px;
+    padding: 0 12px;
+  }
+
+  .app:has(.game-panel) .subpage {
+    width: 100%;
+    height: calc(100dvh - 46px);
+    min-height: 0;
+    padding: 5px;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  /* Главная сетка */
+  .game-panel {
+    height: 100%;
+    min-height: 0;
+    padding: 7px;
+    overflow: hidden;
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows:
+      auto auto auto auto minmax(190px, 1fr) minmax(140px, 22vh);
+
+    gap: 5px;
+  }
+
+  .game-panel > .eyebrow {
+    margin: 0;
+    font-size: 8px;
+  }
+
+  .game-panel > h1 {
+    font-size: 27px;
+    line-height: 1;
+  }
+
+  .game-panel > button.secondary-btn {
+    height: 30px;
+    min-height: 30px;
+    padding: 0 12px;
+    font-size: 8px;
+  }
+
+  .game-panel > .game-pot {
+    display: none;
+  }
+
+  /* Информация о раздаче */
+  .game-panel > .game-info {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+    margin: 0;
+    padding: 5px;
+  }
+
+  .game-info > div {
+    padding: 5px 2px;
+    gap: 3px;
+  }
+
+  .game-info span {
+    font-size: 7px;
+  }
+
+  .game-info strong {
+    font-size: 10px;
+  }
+
+  /* Стол */
+  .game-table.poker-table {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+    border-width: 6px;
+    border-radius: 42% / 28%;
+  }
+
+  .opponent-seat {
+    width: clamp(65px, 19vw, 78px);
+    min-height: 68px;
+    padding: 4px 3px;
+    gap: 2px;
+  }
+
+  .opponent-seat .opponent-avatar {
+    width: 23px;
+    height: 23px;
+    font-size: 10px;
+  }
+
+  .opponent-name {
+    font-size: 7px;
+  }
+
+  .opponent-position,
+  .opponent-bet {
+    font-size: 6px;
+  }
+
+  .opponent-stack {
+    font-size: 8px;
+  }
+
+  .player-chip-pile span {
+    width: 8px;
+    height: 4px;
+  }
+
+  .table-center-kicker {
+    font-size: 7px;
+  }
+
+  .table-center strong {
+    font-size: 25px;
+  }
+
+  .premium-pot-stacks {
+    height: 34px;
+    min-width: 110px;
+    gap: 5px;
+    transform: scale(.85);
+  }
+
+  .premium-pot-chip {
+    width: 30px;
+    height: 9px;
+  }
+
+  /* Карты и управление в две колонки */
+  .game-panel > .game-bottom-layout {
+    display: grid;
+    grid-template-columns: minmax(105px, .8fr) minmax(0, 1.2fr);
+    gap: 6px;
+    min-height: 0;
+    overflow: hidden;
+    margin: 0;
+  }
+
+  .my-cards-panel {
+    min-width: 0;
+    padding: 7px 4px;
+    overflow: hidden;
+  }
+
+  .my-cards-panel h2 {
+    margin: 0;
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+
+  .my-hand {
+    gap: 3px;
+    margin: 8px 0;
+    justify-content: center;
+  }
+
+  .hand-card,
+  .premium-card {
+    width: clamp(34px, 10vw, 43px);
+    height: clamp(50px, 14vw, 62px);
+    padding: 3px;
+  }
+
+  .premium-card .card-corner strong {
+    font-size: 10px;
+  }
+
+  .premium-card .card-corner span {
+    font-size: 8px;
+  }
+
+  .card-main-suit {
+    font-size: 22px;
+  }
+
+  .card-mini-suit {
+    display: none;
+  }
+
+  .my-balance {
+    font-size: 7px;
+    text-align: center;
+  }
+
+  .game-actions-panel {
+    min-width: 0;
+    min-height: 0;
+    overflow-y: auto;
+  }
+
+  .game-status {
+    margin: 2px 0 5px;
+    font-size: 8px;
+  }
+
+  .game-controls,
+  .hod-controls,
+  .betting-controls {
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    padding: 6px;
+    gap: 5px;
+  }
+
+  .game-controls button {
+    min-height: 30px;
+    height: auto;
+    padding: 6px 4px;
+    font-size: 8px;
+    letter-spacing: 0;
+  }
+
+  .game-controls label {
+    margin: 3px 0;
+    font-size: 8px;
+  }
+
+  .game-controls input {
+    min-height: 34px;
+    padding: 5px;
+    font-size: 14px;
+  }
+
+  .hod-multipliers {
+    gap: 3px;
+  }
+
+  .hod-multipliers button {
+    padding: 5px 2px;
+  }
+
+  .hod-actions {
+    gap: 4px;
+  }
+
+  .hod-actions button {
+    padding: 5px 2px;
+    font-size: 7px;
+  }
+
+  .bet-info {
+    font-size: 9px;
+  }
+
+  .swara-result,
+  .game-result {
+    padding: 7px;
+    gap: 5px;
+  }
+
+  .swara-pot {
+    padding: 7px;
+  }
+
+  .swara-pot strong {
+    font-size: 20px;
+  }
+
+  .swara-player-row {
+    padding: 6px;
+    font-size: 8px;
+  }
+}
+
+/* Очень низкие экраны */
+@media (max-width: 600px) and (max-height: 700px) {
+  .game-panel {
+    grid-template-rows:
+      auto auto auto auto minmax(160px, 1fr) minmax(120px, 22vh);
+  }
+
+  .game-panel > h1 {
+    font-size: 23px;
+  }
+
+  .game-table.poker-table {
+    border-width: 4px;
+  }
+}
+/* Верхний игрок располагается над краем стола */
+
+.opponent-seat.is-top-seat {
+  transform: translate(-50%, -40%);
+  z-index: 10;
+}
+/* КОМПАКТНЫЕ КАРТОЧКИ ИГРОКОВ — ПК */
+
+@media (min-width: 900px) {
+  .opponent-seat {
+    width: clamp(88px, 11%, 122px);
+    min-height: 86px;
+    padding: 6px 5px;
+    gap: 3px;
+    border-radius: 10px;
+  }
+
+  .opponent-seat .opponent-avatar {
+    width: 25px;
+    height: 25px;
+    font-size: 11px;
+  }
+
+  .opponent-name {
+    font-size: 9px;
+  }
+
+  .opponent-position {
+    font-size: 7px;
+  }
+
+  .opponent-stack {
+    font-size: 10px;
+  }
+
+  .opponent-bet {
+    font-size: 7px;
+  }
+
+  .current-turn-badge {
+    padding: 2px 7px;
+    font-size: 8px;
+  }
+}
+/* КОМПАКТНЫЕ КАРТОЧКИ ИГРОКОВ — МОБИЛЬНЫЕ */
+
+@media (max-width: 899px) {
+  .opponent-seat {
+    width: clamp(64px, 18vw, 82px);
+    min-height: 68px;
+    padding: 4px 3px;
+    gap: 2px;
+    border-radius: 8px;
+  }
+
+  .opponent-seat .opponent-avatar {
+    width: 21px;
+    height: 21px;
+    font-size: 9px;
+  }
+
+  .opponent-name {
+    font-size: 7px;
+  }
+
+  .opponent-position {
+    font-size: 6px;
+  }
+
+  .opponent-stack {
+    font-size: 8px;
+  }
+
+  .opponent-bet {
+    font-size: 6px;
+  }
+
+  .player-chip-pile span {
+    width: 8px;
+    height: 4px;
+  }
+}
+/* SOUND TOGGLE */
+
+.sound-toggle {
+  background: #ffffff08;
+  border: 1px solid #ffffff25;
+  color: #c6f36b;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.sound-toggle:hover {
+  background: #ffffff18;
+}
+
+@media (max-width: 500px) {
+  .sound-toggle {
+    padding: 6px 8px;
+    font-size: 8px;
+  }
+}
+
+/* =================================
+   SOUND VOLUME CONTROL
+================================= */
+
+.sound-volume-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.sound-volume-control input {
+  width: 95px;
+  height: 5px;
+  accent-color: #c6f36b;
+  cursor: pointer;
+}
+
+.sound-volume-control span {
+  min-width: 35px;
+  color: #c6f36b;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+@media (max-width: 500px) {
+  .sound-volume-control {
+    gap: 4px;
+  }
+
+  .sound-volume-control input {
+    width: 55px;
+  }
+
+  .sound-volume-control span {
+    font-size: 8px;
+    min-width: 28px;
+  }
+}
+
+/* =================================
+   PLAYER PROFILE COLORS
+================================= */
+
+.player-avatar.avatar-color-1,
+.opponent-seat .opponent-avatar.avatar-color-1 {
+  background: linear-gradient(145deg, #63c5ff, #2563a8);
+  color: white;
+}
+
+.player-avatar.avatar-color-2,
+.opponent-seat .opponent-avatar.avatar-color-2 {
+  background: linear-gradient(145deg, #d78aff, #843db5);
+  color: white;
+}
+
+.player-avatar.avatar-color-3,
+.opponent-seat .opponent-avatar.avatar-color-3 {
+  background: linear-gradient(145deg, #ff9c75, #c64b35);
+  color: white;
+}
+
+.player-avatar.avatar-color-4,
+.opponent-seat .opponent-avatar.avatar-color-4 {
+  background: linear-gradient(145deg, #54d6c0, #168b7d);
+  color: white;
+}
+
+.player-avatar.avatar-color-5,
+.opponent-seat .opponent-avatar.avatar-color-5 {
+  background: linear-gradient(145deg, #f4d16d, #b58b27);
+  color: #252016;
+}
+
+.player-avatar.avatar-color-6,
+.opponent-seat .opponent-avatar.avatar-color-6 {
+  background: linear-gradient(145deg, #f17dba, #ac367d);
+  color: white;
+}
+
+.player-avatar.avatar-color-7,
+.opponent-seat .opponent-avatar.avatar-color-7 {
+  background: linear-gradient(145deg, #8fa6ff, #4859bb);
+  color: white;
+}
+
+.player-avatar.avatar-color-8,
+.opponent-seat .opponent-avatar.avatar-color-8 {
+  background: linear-gradient(145deg, #9acb78, #4d843c);
+  color: white;
+}
+
+/* Подсветка активного игрока */
+
+.opponent-seat.is-current .opponent-avatar {
+  box-shadow:
+    0 0 0 2px #e7c77d,
+    0 0 12px #e7c77d99;
+}
+
+/* Сбросивший игрок */
+
+.opponent-seat.is-folded .opponent-avatar {
+  filter: grayscale(1);
+}
+/* =================================
+   PLAYER STATUS DESIGN
+================================= */
+
+/* Игрок, чей сейчас ход */
+.opponent-seat.is-current {
+  border: 1px solid #e7c77d;
+
+  box-shadow:
+    0 0 0 2px #e7c77d35,
+    0 0 18px #e7c77d65;
+
+  animation: activePlayerGlow 2s ease-in-out infinite;
+}
+
+@keyframes activePlayerGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 2px #e7c77d25, 0 0 10px #e7c77d35;
+  }
+  50% {
+    box-shadow: 0 0 0 3px #e7c77d55, 0 0 20px #e7c77d75;
+  }
+}
+
+/* Значок хода */
+.current-turn-badge {
+  background: linear-gradient(135deg, #f6df9a, #c49a45);
+  color: #252014;
+  border-radius: 20px;
+  padding: 3px 10px;
+  font-size: 8px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  box-shadow: 0 2px 8px #d8b65b55;
+}
+
+/* Игрок сбросил карты */
+.opponent-seat.is-folded {
+  opacity: .42;
+  filter: grayscale(.75);
+}
+
+.opponent-status {
+  padding: 3px 8px;
+  background: #792d32;
+  color: #ffd2d2;
+  border-radius: 20px;
+  font-size: 7px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* Собственная карточка */
+.opponent-seat.is-me {
+  border-color: #c6f36b;
+}
+.opponent-avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (max-width: 899px) {
+  .opponent-avatar {
+    font-size: 13px;
+  }
+}
+
+/* =================================
+   AVATAR PICKER
+================================= */
+
+.avatar-picker {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 9px;
+  margin: 10px 0;
+  max-width: 390px;
+}
+
+.avatar-option {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  aspect-ratio: 1;
+  min-width: 0;
+
+  background: #17221b;
+  border: 2px solid #ffffff18;
+  border-radius: 12px;
+
+  font-size: 25px;
+  cursor: pointer;
+
+  transition: .2s ease;
+}
+
+.avatar-option:hover {
+  background: #26372b;
+  transform: translateY(-2px);
+}
+
+.avatar-option.selected {
+  border-color: #c6f36b;
+  background: #33452a;
+  box-shadow: 0 0 12px #c6f36b55;
+  transform: scale(1.05);
+}
+
+.selected-avatar-label {
+  color: #c6f36b;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 4px 0 12px;
+}
+
+@media (max-width: 500px) {
+  .avatar-picker {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .avatar-option {
+    font-size: 23px;
+    border-radius: 9px;
+  }
+}
+
+/* ==========================================
+   SETUP SCREEN — RESTORE PAGE SCROLL
+========================================== */
+
+html:has(.setup-panel),
+body:has(.setup-panel) {
+  height: auto !important;
+  min-height: 100%;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+.app:has(.setup-panel) {
+  height: auto !important;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden !important;
+  overflow-y: visible !important;
+}
+
+.app:has(.setup-panel) .subpage {
+  height: auto !important;
+  min-height: calc(100vh - 58px);
+  min-height: calc(100dvh - 58px);
+  max-height: none !important;
+  overflow: visible !important;
+  padding-bottom: 35px;
+}
+
+.setup-panel {
+  height: auto !important;
+  min-height: 0;
+  max-height: none !important;
+  overflow: visible !important;
+  box-sizing: border-box;
+  margin-bottom: 25px;
+}
+
+/* ==========================================
+   LOBBY SCREEN — RESTORE PAGE SCROLL
+========================================== */
+
+html:has(.players-list),
+body:has(.players-list) {
+  height: auto !important;
+  min-height: 100%;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+.app:has(.players-list) {
+  height: auto !important;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden !important;
+  overflow-y: visible !important;
+}
+
+.app:has(.players-list) .subpage {
+  height: auto !important;
+  min-height: calc(100vh - 58px);
+  min-height: calc(100dvh - 58px);
+  max-height: none !important;
+  overflow: visible !important;
+  padding-bottom: 35px;
+}
+
+.app:has(.players-list) .setup-panel {
+  height: auto !important;
+  min-height: 0;
+  max-height: none !important;
+  overflow: visible !important;
+  margin-bottom: 25px;
+}
+
+.app:has(.players-list) .players-list {
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.app:has(.players-list) .create-submit {
+  margin-bottom: 15px;
+}
+
+/* ==========================================
+   SHOWDOWN — COMPACT OPPONENT CARDS
+========================================== */
+
+.opponent-cards {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  width: 100%;
+  min-width: 0;
+  overflow: visible;
+}
+
+.opponent-cards .hand-card.premium-card {
+  width: calc((100% - 6px) / 3) !important;
+  max-width: 30px;
+  min-width: 0;
+  height: auto !important;
+  aspect-ratio: 5 / 7;
+  flex: 0 1 auto;
+  padding: 2px;
+  border-radius: 4px;
+}
+
+.opponent-cards .card-corner {
+  gap: 0;
+}
+
+.opponent-cards .card-corner strong {
+  font-size: 8px;
+}
+
+.opponent-cards .card-corner span {
+  font-size: 7px;
+}
+
+.opponent-cards .card-main-suit {
+  font-size: 14px;
+}
+
+.opponent-cards .card-mini-suit {
+  font-size: 7px;
+}
+
+.opponent-cards .joker-tag {
+  font-size: 5px;
+}
+
+/* Телефон */
+
+@media (max-width: 899px) {
+  .opponent-cards {
+    gap: 2px;
+  }
+
+  .opponent-cards .hand-card.premium-card {
+    max-width: 23px;
+    padding: 1px;
+  }
+
+  .opponent-cards .card-corner strong {
+    font-size: 6px;
+  }
+
+  .opponent-cards .card-corner span {
+    font-size: 5px;
+  }
+
+  .opponent-cards .card-main-suit {
+    font-size: 10px;
+  }
+
+  .opponent-cards .card-mini-suit {
+    display: none;
+  }
+}
+
+/* Скрываем старые статичные символы при вскрытии */
+
+.opponent-cards.showdown-cards > span {
+  display: none !important;
+}
+
+/* ==========================================
+   TRYNKA — CLEAN CLASSIC PLAYING CARDS
+========================================== */
+
+/* Чистая поверхность карты */
+
+.premium-card {
+  position: relative;
+  background: #ffffff !important;
+  background-image: none !important;
+  color: #17191d;
+  border: 1px solid #d7dce2 !important;
+  border-radius: 7px !important;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, .22) !important;
+  filter: none !important;
+  overflow: hidden;
+}
+
+/* Убираем старые декоративные эффекты */
+
+.premium-card::before,
+.premium-card::after,
+.premium-card .card-inner::before,
+.premium-card .card-inner::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* Внутренняя поверхность */
+
+.premium-card .card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #ffffff !important;
+  background-image: none !important;
+  border: none !important;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+/* Масти */
+
+.premium-card.red {
+  color: #d52638 !important;
+}
+
+.premium-card.black {
+  color: #17191d !important;
+}
+
+/* Достоинство и масть в углах */
+
+.premium-card .card-corner {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+
+  width: auto;
+  font-size: 12px;
+  line-height: .95;
+  font-weight: 900;
+}
+
+.premium-card .card-corner strong {
+  font-size: 17px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.premium-card .card-corner span {
+  font-size: 11px;
+  line-height: 1;
+}
+
+/* Нижний угол */
+
+.premium-card .card-corner.bottom {
+  top: auto;
+  left: auto;
+  right: 5px;
+  bottom: 5px;
+  transform: rotate(180deg);
+}
+
+/* Большая центральная масть */
+
+.premium-card .card-center {
+  position: absolute;
+  inset: 0;
+
+  display: grid;
+  place-items: center;
+
+  background: transparent !important;
+  background-image: none !important;
+}
+
+.premium-card .card-main-suit {
+  font-size: 38px;
+  font-weight: 400;
+  line-height: 1;
+  text-shadow: none !important;
+}
+
+/* Большие карты игрока */
+
+.my-hand .premium-card .card-main-suit {
+  font-size: 42px;
+}
+
+/* Маленькие карты соперников */
+
+.opponent-cards .premium-card {
+  max-width: 30px;
+}
+
+.opponent-cards .premium-card .card-corner {
+  top: 3px;
+  left: 2px;
+}
+
+.opponent-cards .premium-card .card-corner strong {
+  font-size: 7px;
+}
+
+.opponent-cards .premium-card .card-corner span {
+  font-size: 6px;
+}
+
+.opponent-cards .premium-card .card-corner.bottom {
+  right: 2px;
+  bottom: 3px;
+}
+
+.opponent-cards .premium-card .card-main-suit {
+  font-size: 13px !important;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 899px) {
+  .my-hand .premium-card .card-main-suit {
+    font-size: 31px;
+  }
+
+  .opponent-cards .premium-card {
+    max-width: 23px;
+  }
+
+  .opponent-cards .premium-card .card-main-suit {
+    font-size: 10px !important;
+  }
+}
+
+/* ==========================================
+   SHOWDOWN — LARGER, READABLE CARDS
+========================================== */
+
+.opponent-seat:has(.opponent-cards.showdown-cards) {
+  overflow: visible !important;
+  z-index: 15;
+}
+
+.opponent-cards.showdown-cards {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  justify-content: center;
+  align-items: center;
+
+  width: 112px !important;
+  min-width: 112px !important;
+  max-width: none !important;
+
+  gap: 3px;
+  overflow: visible !important;
+  position: relative;
+  z-index: 10;
+}
+
+.opponent-cards.showdown-cards .premium-card {
+  width: 34px !important;
+  min-width: 34px !important;
+  max-width: 34px !important;
+  height: auto !important;
+  aspect-ratio: 5 / 7;
+
+  flex: 0 0 34px !important;
+  padding: 2px !important;
+  overflow: hidden;
+}
+
+/* Чёткие достоинства */
+
+.opponent-cards.showdown-cards .card-corner {
+  top: 3px;
+  left: 3px;
+  gap: 1px;
+}
+
+.opponent-cards.showdown-cards .card-corner strong {
+  font-size: 10px !important;
+  font-weight: 900;
+}
+
+.opponent-cards.showdown-cards .card-corner span {
+  font-size: 8px !important;
+}
+
+.opponent-cards.showdown-cards .card-corner.bottom {
+  top: auto;
+  left: auto;
+  right: 3px;
+  bottom: 3px;
+}
+
+.opponent-cards.showdown-cards .card-main-suit {
+  font-size: 20px !important;
+}
+
+/* Телефон */
+
+@media (max-width: 899px) {
+  .opponent-cards.showdown-cards {
+    width: 96px !important;
+    min-width: 96px !important;
+    gap: 3px;
+  }
+
+  .opponent-cards.showdown-cards .premium-card {
+    width: 30px !important;
+    min-width: 30px !important;
+    max-width: 30px !important;
+    flex: 0 0 30px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner strong {
+    font-size: 9px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner span {
+    font-size: 7px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-main-suit {
+    font-size: 17px !important;
+  }
+}
+
+/* ==========================================
+   TRYНЬКА — NEW POKER PLAYER SEATS
+========================================== */
+
+/* Общая карточка игрока */
+
+.opponent-seat {
+  width: max-content !important;
+  min-width: 0 !important;
+  max-width: calc(100vw - 20px);
+  min-height: auto !important;
+
+  padding: 8px 9px !important;
+  gap: 6px !important;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  overflow: visible !important;
+  border-radius: 10px;
+
+  background: linear-gradient(145deg, #202d25, #111a15);
+  border: 1px solid #ffffff25;
+
+  text-align: left;
+}
+
+/* Верхняя строка: аватар + карты */
+
+.opponent-main-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+
+  width: max-content;
+  max-width: 100%;
+  overflow: visible;
+}
+
+/* Аватар и никнейм */
+
+.opponent-identity {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.opponent-seat .opponent-avatar {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  font-size: 15px;
+}
+
+.opponent-info {
+  width: auto;
+  min-width: 0;
+  max-width: 85px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.opponent-name {
+  max-width: 85px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 10px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+/* Карты соперников */
+
+.opponent-cards {
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+
+  gap: 3px;
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+}
+
+/* Закрытые карты */
+
+.opponent-cards .opponent-card-back {
+  display: block;
+  width: 39px;
+  height: 55px;
+  flex-shrink: 0;
+
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 4px,
+      #ffffff18 4px,
+      #ffffff18 6px
+    ),
+    linear-gradient(145deg, #365d83, #172d49);
+
+  border: 2px solid #d6dfeb;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px #0007;
+}
+
+/* Открытые карты */
+
+.opponent-cards.showdown-cards .premium-card {
+  width: 39px !important;
+  min-width: 39px !important;
+  max-width: 39px !important;
+  height: 55px !important;
+
+  flex: 0 0 39px !important;
+  padding: 2px !important;
+
+  border-radius: 5px !important;
+  box-shadow: 0 3px 7px #0008 !important;
+}
+
+.opponent-cards.showdown-cards .card-corner {
+  top: 3px;
+  left: 3px;
+}
+
+.opponent-cards.showdown-cards .card-corner strong {
+  font-size: 11px !important;
+  font-weight: 900;
+}
+
+.opponent-cards.showdown-cards .card-corner span {
+  font-size: 8px !important;
+}
+
+.opponent-cards.showdown-cards .card-corner.bottom {
+  right: 3px;
+  bottom: 3px;
+}
+
+.opponent-cards.showdown-cards .card-main-suit {
+  font-size: 22px !important;
+}
+
+.opponent-cards.showdown-cards .card-mini-suit {
+  display: none;
+}
+
+/* Очки соперника при вскрытии */
+
+.opponent-score {
+  flex: 0 0 100%;
+  width: 100%;
+  text-align: center;
+
+  color: #c6f36b;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: .7px;
+}
+
+/* Нижняя строка: баланс и фишки */
+
+.opponent-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 9px;
+  width: 100%;
+  min-height: 17px;
+}
+
+.opponent-footer .opponent-stack {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+
+  white-space: nowrap;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.opponent-stack strong {
+  font-size: 13px;
+  font-weight: 900;
+  color: #e6efdc;
+}
+
+.opponent-stack span {
+  color: #b6c4b5;
+  font-size: 8px;
+  font-weight: 800;
+}
+
+.opponent-footer .player-chip-stacks {
+  display: flex;
+  align-items: flex-end;
+  flex-shrink: 0;
+  height: 18px;
+  gap: 3px;
+}
+
+.opponent-footer .player-chip-pile span {
+  width: 13px;
+  height: 5px;
+}
+
+/* Убираем отдельную строку ставки, если она ещё осталась */
+
+.opponent-bet {
+  display: none !important;
+}
+
+/* Статусы */
+
+.opponent-status {
+  font-size: 8px;
+  font-weight: 900;
+}
+
+.current-turn-badge {
+  width: fit-content;
+  font-size: 8px;
+}
+
+/* Выделение активного игрока */
+
+.opponent-seat.is-current {
+  border-color: #e7c77d;
+}
+
+.opponent-seat.is-me {
+  border-color: #c6f36b;
+}
+
+/* ==========================================
+   MOBILE — COMPACT POKER SEATS
+========================================== */
+
+@media (max-width: 899px) {
+
+  .opponent-seat {
+    padding: 5px 6px !important;
+    gap: 4px !important;
+  }
+
+  .opponent-main-row {
+    gap: 5px;
+  }
+
+  .opponent-seat .opponent-avatar {
+    width: 26px;
+    height: 26px;
+    font-size: 12px;
+  }
+
+  .opponent-info {
+    max-width: 65px;
+  }
+
+  .opponent-name {
+    max-width: 65px;
+    font-size: 8px;
+  }
+
+  .opponent-cards {
+    gap: 2px;
+  }
+
+  .opponent-cards .opponent-card-back {
+    width: 30px;
+    height: 43px;
+  }
+
+  .opponent-cards.showdown-cards .premium-card {
+    width: 30px !important;
+    min-width: 30px !important;
+    max-width: 30px !important;
+    height: 43px !important;
+    flex: 0 0 30px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner strong {
+    font-size: 9px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner span {
+    font-size: 7px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-main-suit {
+    font-size: 17px !important;
+  }
+
+  .opponent-footer .opponent-stack {
+    font-size: 10px;
+  }
+
+  .opponent-stack strong {
+    font-size: 11px;
+  }
+
+  .opponent-footer .player-chip-pile span {
+    width: 9px;
+    height: 4px;
+  }
+
+  .opponent-score {
+    font-size: 9px;
+  }
+}
+
+/* ==========================================
+   TRYNKA — GGPOKER INSPIRED PLAYER SEATS
+========================================== */
+
+/* Общая карточка игрока */
+.game-table.poker-table .opponent-seat {
+  width: var(--seat-width, 190px) !important;
+  min-height: 0 !important;
+  height: auto !important;
+
+  padding: 6px 7px !important;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  gap: 5px !important;
+
+  overflow: visible !important;
+
+  background: rgba(12, 26, 19, .94) !important;
+  border: 1px solid #ffffff25;
+  border-radius: 9px;
+
+  box-shadow: 0 4px 12px #0008;
+  text-align: left;
+}
+
+/* Верхний ряд */
+.opponent-main-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px;
+
+  width: 100%;
+  overflow: visible;
+}
+
+/* Аватар и никнейм */
+.opponent-identity {
+  display: flex;
+  align-items: center;
+  flex: 0 0 84px;
+  min-width: 0;
+  gap: 5px;
+}
+
+.game-table.poker-table .opponent-avatar {
+  width: 27px;
+  height: 27px;
+  flex-shrink: 0;
+  font-size: 13px;
+  border-radius: 50%;
+}
+
+.opponent-info {
+  min-width: 0;
+  width: 52px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.opponent-name {
+  max-width: 52px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  color: #fff;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+/* Карты */
+.opponent-cards {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  gap: 2px;
+
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  overflow: visible !important;
+}
+
+/* Закрытые карты */
+.opponent-cards .opponent-card-back {
+  display: block;
+  width: 30px;
+  height: 43px;
+  flex: 0 0 30px;
+
+  background:
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 3px,
+      #ffffff18 3px,
+      #ffffff18 5px
+    ),
+    linear-gradient(145deg, #365d83, #172d49);
+
+  border: 1px solid #d6dfeb;
+  border-radius: 4px;
+  box-shadow: 0 2px 5px #0008;
+}
+
+/* Открытые карты */
+.opponent-cards.showdown-cards .premium-card {
+  width: 30px !important;
+  min-width: 30px !important;
+  max-width: 30px !important;
+  height: 43px !important;
+
+  flex: 0 0 30px !important;
+  padding: 2px !important;
+
+  border-radius: 4px !important;
+  transform: none !important;
+}
+
+.opponent-cards.showdown-cards .card-corner {
+  top: 3px;
+  left: 2px;
+}
+
+.opponent-cards.showdown-cards .card-corner strong {
+  font-size: 9px !important;
+}
+
+.opponent-cards.showdown-cards .card-corner span {
+  font-size: 7px !important;
+}
+
+.opponent-cards.showdown-cards .card-corner.bottom {
+  right: 2px;
+  bottom: 3px;
+}
+
+.opponent-cards.showdown-cards .card-main-suit {
+  font-size: 17px !important;
+}
+
+/* Очки */
+.opponent-score {
+  flex: 0 0 100%;
+  width: 100%;
+  text-align: center;
+
+  color: #c6f36b;
+  font-size: 10px;
+  font-weight: 900;
+}
+
+/* Нижний ряд */
+.opponent-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+
+  width: 100%;
+  min-height: 17px;
+}
+
+.opponent-footer .opponent-stack {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+  white-space: nowrap;
+
+  color: #fff;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.opponent-stack strong {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.opponent-stack span {
+  color: #b8c5b7;
+  font-size: 7px;
+  font-weight: 800;
+}
+
+/* Стопка фишек */
+.opponent-footer .player-chip-stacks {
+  display: flex;
+  flex-shrink: 0;
+  align-items: flex-end;
+  gap: 2px;
+  height: 17px;
+}
+
+.opponent-footer .player-chip-pile span {
+  width: 10px;
+  height: 4px;
+}
+
+/* Удаляем старую ставку */
+.opponent-bet {
+  display: none !important;
+}
+
+/* Статусы */
+.opponent-seat.is-current {
+  border-color: #e7c77d;
+  box-shadow: 0 0 12px #e7c77d55;
+}
+
+.opponent-seat.is-me {
+  border-color: #c6f36b;
+}
+
+.opponent-seat.is-folded {
+  opacity: .45;
+}
+
+/* ==========================================
+   7–8 PLAYERS — EXTRA COMPACT
+========================================== */
+
+.opponent-seat[style*="--seat-width: 190px"] {
+  gap: 4px !important;
+}
+
+.opponent-seat[style*="--seat-width: 190px"] .opponent-identity {
+  flex-basis: 78px;
+}
+
+.opponent-seat[style*="--seat-width: 190px"] .opponent-cards {
+  gap: 1px;
+}
+
+.opponent-seat[style*="--seat-width: 190px"] .opponent-cards .premium-card,
+.opponent-seat[style*="--seat-width: 190px"] .opponent-card-back {
+  width: 29px !important;
+  min-width: 29px !important;
+  max-width: 29px !important;
+  height: 41px !important;
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 899px) {
+
+  .game-table.poker-table .opponent-seat {
+    width: min(var(--seat-width, 190px), 148px) !important;
+    padding: 4px !important;
+    gap: 4px !important;
+    border-radius: 7px;
+  }
+
+  .opponent-main-row {
+    gap: 3px;
+  }
+
+  .opponent-identity {
+    flex-basis: 62px;
+    gap: 3px;
+  }
+
+  .game-table.poker-table .opponent-avatar {
+    width: 23px;
+    height: 23px;
+    font-size: 11px;
+  }
+
+  .opponent-info {
+    width: 36px;
+  }
+
+  .opponent-name {
+    max-width: 36px;
+    font-size: 7px;
+  }
+
+  .opponent-cards {
+    gap: 1px;
+  }
+
+  .opponent-cards .opponent-card-back {
+    width: 24px;
+    height: 35px;
+    flex-basis: 24px;
+  }
+
+  .opponent-cards.showdown-cards .premium-card {
+    width: 24px !important;
+    min-width: 24px !important;
+    max-width: 24px !important;
+    height: 35px !important;
+    flex: 0 0 24px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner strong {
+    font-size: 7px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner span {
+    font-size: 5px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-main-suit {
+    font-size: 13px !important;
+  }
+
+  .opponent-stack strong {
+    font-size: 10px;
+  }
+
+  .opponent-stack span {
+    font-size: 6px;
+  }
+
+  .opponent-footer .player-chip-pile span {
+    width: 7px;
+    height: 3px;
+  }
+
+  .opponent-score {
+    font-size: 8px;
+  }
+}
+
+/* ==========================================
+   HAND COMBINATION HIGHLIGHT
+========================================== */
+
+.my-hand .combination-highlight {
+  border: 2px solid #f3cc63 !important;
+
+  box-shadow:
+    0 0 0 2px #e2b84c66,
+    0 0 12px #f3cc6380,
+    0 8px 20px #0007 !important;
+
+  transform: translateY(-5px);
+  z-index: 3;
+  transition: .2s ease;
+}
+
+/* Очки игрока рядом с картами */
+
+.my-hand-score {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  align-self: center;
+
+  min-width: 60px;
+  gap: 5px;
+  padding: 8px;
+
+  background: #18251b;
+  border: 1px solid #c6f36b66;
+  border-radius: 9px;
+}
+
+.my-hand-score span {
+  color: #aab99e;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .7px;
+}
+
+.my-hand-score strong {
+  color: #c6f36b;
+  font-size: 23px;
+  font-weight: 900;
+  text-shadow: 0 0 10px #c6f36b44;
+}
+
+@media (max-width: 600px) {
+  .my-hand-score {
+    min-width: 43px;
+    padding: 5px 3px;
+    gap: 3px;
+  }
+
+  .my-hand-score span {
+    font-size: 6px;
+  }
+
+  .my-hand-score strong {
+    font-size: 16px;
+  }
+}
+
+/* ==========================================
+   SHOWDOWN — CARD REVEAL ANIMATION
+========================================== */
+
+.opponent-cards.showdown-cards .premium-card {
+  transform-origin: center;
+  animation: pokerCardReveal .5s ease-out both;
+}
+
+.opponent-cards.showdown-cards .premium-card:nth-child(2) {
+  animation-delay: .08s;
+}
+
+.opponent-cards.showdown-cards .premium-card:nth-child(3) {
+  animation-delay: .16s;
+}
+
+@keyframes pokerCardReveal {
+  0% {
+    opacity: 0;
+    transform: perspective(400px) rotateY(90deg) scale(.85);
+  }
+
+  65% {
+    opacity: 1;
+    transform: perspective(400px) rotateY(-8deg) scale(1.04);
+  }
+
+  100% {
+    opacity: 1;
+    transform: perspective(400px) rotateY(0) scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opponent-cards.showdown-cards .premium-card {
+    animation: none;
+  }
+}
+
+/* ==========================================
+   TRYNKA — MOBILE PORTRAIT POKER TABLE
+========================================== */
+
+@media screen and (max-width: 600px) and (orientation: portrait) {
+
+  /* Игровой стол */
+  .game-table.poker-table {
+    width: 100%;
+    overflow: visible !important;
+    border-radius: 35% / 24%;
+    border-width: 6px;
+  }
+
+  /* Карточки игроков */
+  .game-table.poker-table .opponent-seat {
+    width: clamp(116px, 33vw, 132px) !important;
+    min-height: 0 !important;
+    height: auto !important;
+
+    padding: 5px !important;
+    gap: 4px !important;
+
+    border-radius: 8px;
+    overflow: visible !important;
+  }
+
+  /* Верхняя строка */
+  .opponent-main-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3px;
+    width: 100%;
+  }
+
+  /* Аватар и никнейм */
+  .opponent-identity {
+    flex: 0 0 38px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+  }
+
+  .game-table.poker-table .opponent-avatar {
+    width: 23px;
+    height: 23px;
+    font-size: 11px;
+  }
+
+  .opponent-info {
+    width: 38px;
+    max-width: 38px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .opponent-name {
+    max-width: 38px;
+    font-size: 7px;
+    text-align: center;
+  }
+
+  /* Карты */
+  .opponent-cards {
+    display: flex !important;
+    flex: 1 1 auto;
+    min-width: 0 !important;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 2px;
+    flex-wrap: nowrap;
+  }
+
+  /* Закрытые карты */
+  .opponent-cards .opponent-card-back {
+    width: clamp(18px, 5vw, 21px);
+    height: auto;
+    aspect-ratio: 5 / 7;
+
+    flex: 0 0 clamp(18px, 5vw, 21px);
+    border-radius: 3px;
+  }
+
+  /* Открытые карты */
+  .opponent-cards.showdown-cards .premium-card {
+    width: clamp(18px, 5vw, 21px) !important;
+    min-width: clamp(18px, 5vw, 21px) !important;
+    max-width: clamp(18px, 5vw, 21px) !important;
+
+    height: auto !important;
+    aspect-ratio: 5 / 7;
+
+    flex: 0 0 clamp(18px, 5vw, 21px) !important;
+    padding: 2px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner {
+    top: 2px;
+    left: 2px;
+  }
+
+  .opponent-cards.showdown-cards .card-corner strong {
+    font-size: 7px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner span {
+    font-size: 6px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner.bottom {
+    right: 2px;
+    bottom: 2px;
+  }
+
+  .opponent-cards.showdown-cards .card-main-suit {
+    font-size: 12px !important;
+  }
+
+  /* Очки соперников */
+  .opponent-score {
+    flex: 0 0 100%;
+    margin-top: 2px;
+    font-size: 8px;
+    text-align: center;
+  }
+
+  /* Баланс */
+  .opponent-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3px;
+    width: 100%;
+  }
+
+  .opponent-footer .opponent-stack {
+    gap: 3px;
+    font-size: 9px;
+  }
+
+  .opponent-footer .opponent-stack strong {
+    font-size: 10px;
+  }
+
+  .opponent-footer .opponent-stack span {
+    font-size: 6px;
+  }
+
+  /* Стопка фишек */
+  .opponent-footer .player-chip-stacks {
+    gap: 2px;
+    height: 14px;
+  }
+
+  .opponent-footer .player-chip-pile span {
+    width: 7px;
+    height: 4px;
+  }
+
+  /* Статусы */
+  .current-turn-badge {
+    padding: 2px 5px;
+    font-size: 6px;
+  }
+
+  .opponent-status {
+    padding: 2px 4px;
+    font-size: 6px;
+  }
+
+  /* Центральный банк */
+  .table-center strong {
+    font-size: 27px;
+  }
+
+  .premium-pot-stacks {
+    transform: scale(.85);
+  }
+
+  /* Собственные карты */
+  .game-panel > .game-bottom-layout {
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+    gap: 7px;
+  }
+
+  .my-cards-panel {
+    min-width: 0;
+    padding: 8px 5px;
+  }
+
+  .my-hand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 3px;
+  }
+
+  .my-hand .premium-card {
+    width: clamp(34px, 10vw, 44px);
+    height: auto;
+    aspect-ratio: 5 / 7;
+    flex-shrink: 1;
+    padding: 3px;
+  }
+
+  .my-hand .card-main-suit {
+    font-size: 21px;
+  }
+
+  /* Очки возле своих карт */
+  .my-hand-score {
+    min-width: 38px;
+    padding: 4px 2px;
+  }
+
+  .my-hand-score span {
+    font-size: 5px;
+  }
+
+  .my-hand-score strong {
+    font-size: 15px;
+  }
+}
+
+/* ==========================================
+   MOBILE — COMPACT PLAYER SEATS
+========================================== */
+
+@media screen and (max-width: 600px) and (orientation: portrait) {
+
+  .game-table.poker-table .opponent-seat {
+    width: clamp(96px, 27vw, 106px) !important;
+    max-width: calc(50% - 8px);
+    min-height: 0 !important;
+    padding: 4px !important;
+    gap: 3px !important;
+  }
+
+  .opponent-main-row {
+    flex-wrap: nowrap !important;
+    justify-content: space-between;
+    gap: 2px;
+  }
+
+  .opponent-identity {
+    flex: 0 0 32px !important;
+    gap: 2px;
+  }
+
+  .game-table.poker-table .opponent-avatar {
+    width: 20px;
+    height: 20px;
+    font-size: 10px;
+  }
+
+  .opponent-info {
+    width: 30px;
+    max-width: 30px;
+  }
+
+  .opponent-name {
+    max-width: 30px;
+    font-size: 6px;
+  }
+
+  .opponent-cards {
+    flex-shrink: 1;
+    gap: 1px;
+    min-width: 0;
+  }
+
+  .opponent-cards .opponent-card-back {
+    width: 17px;
+    height: auto;
+    aspect-ratio: 5 / 7;
+    flex: 0 0 17px;
+  }
+
+  .opponent-cards.showdown-cards .premium-card {
+    width: 17px !important;
+    min-width: 17px !important;
+    max-width: 17px !important;
+    height: auto !important;
+    aspect-ratio: 5 / 7;
+    flex: 0 0 17px !important;
+    padding: 1px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner strong {
+    font-size: 6px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-main-suit {
+    font-size: 11px !important;
+  }
+
+  .opponent-footer .opponent-stack strong {
+    font-size: 9px;
+  }
+
+  .opponent-footer .player-chip-pile span {
+    width: 6px;
+    height: 3px;
+  }
+}
+
+
+/* ==========================================
+   MOBILE — FULL SIZE OPPONENT CARDS
+========================================== */
+
+@media screen and (max-width: 600px) and (orientation: portrait) {
+
+  .game-table.poker-table .opponent-seat {
+    width: clamp(112px, 32vw, 126px) !important;
+    max-width: calc(50% - 4px);
+    padding: 4px !important;
+  }
+
+  .opponent-main-row {
+    display: flex;
+    flex-wrap: nowrap !important;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2px;
+  }
+
+  /* Аватар */
+  .opponent-identity {
+    flex: 0 0 26px !important;
+    min-width: 26px;
+    gap: 2px;
+  }
+
+  .game-table.poker-table .opponent-avatar {
+    width: 23px;
+    height: 23px;
+  }
+
+  .opponent-info {
+    width: 26px;
+    max-width: 26px;
+  }
+
+  .opponent-name {
+    max-width: 26px;
+    font-size: 6px;
+  }
+
+  /* Контейнер карт */
+  .opponent-cards {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-wrap: nowrap !important;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0 !important;
+    overflow: visible !important;
+  }
+
+  /* Закрытые карты */
+  .opponent-cards .opponent-card-back {
+    width: 32px !important;
+    height: 46px !important;
+    flex: 0 0 32px !important;
+    aspect-ratio: auto !important;
+    border-radius: 4px;
+  }
+
+  /* Открытые карты — настоящие пропорции */
+  .opponent-cards.showdown-cards .premium-card {
+    width: 32px !important;
+    min-width: 32px !important;
+    max-width: 32px !important;
+    height: 46px !important;
+
+    flex: 0 0 32px !important;
+    aspect-ratio: auto !important;
+    padding: 2px !important;
+    border-radius: 4px !important;
+    transform: none !important;
+  }
+
+  /* Лёгкое перекрытие */
+  .opponent-cards > * + * {
+    margin-left: -12px !important;
+  }
+
+  .opponent-cards > * {
+    position: relative;
+  }
+
+  .opponent-cards > *:nth-child(1) {
+    z-index: 1;
+  }
+
+  .opponent-cards > *:nth-child(2) {
+    z-index: 2;
+  }
+
+  .opponent-cards > *:nth-child(3) {
+    z-index: 3;
+  }
+
+  /* Достоинства */
+  .opponent-cards.showdown-cards .card-corner {
+    top: 3px;
+    left: 3px;
+  }
+
+  .opponent-cards.showdown-cards .card-corner strong {
+    font-size: 10px !important;
+    font-weight: 900;
+  }
+
+  .opponent-cards.showdown-cards .card-corner span {
+    font-size: 8px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-corner.bottom {
+    top: auto;
+    left: auto;
+    right: 3px;
+    bottom: 3px;
+  }
+
+  /* Центральная масть */
+  .opponent-cards.showdown-cards .card-main-suit {
+    font-size: 19px !important;
+  }
+
+  .opponent-cards.showdown-cards .card-mini-suit {
+    display: none !important;
+  }
+}
+
+/* ==========================================
+   MOBILE — MY OWN CARDS
+========================================== */
+
+@media screen and (max-width: 600px) and (orientation: portrait) {
+
+  .my-cards-panel {
+    overflow: visible !important;
+    min-width: 0;
+  }
+
+  .my-hand {
+    display: flex !important;
+    flex-direction: row;
+    flex-wrap: wrap !important;
+    justify-content: center;
+    align-items: center;
+    gap: 5px !important;
+    width: 100%;
+    overflow: visible !important;
+  }
+
+  /* Три собственные карты */
+  .my-hand > .premium-card {
+    width: clamp(37px, 11.5vw, 46px) !important;
+    min-width: clamp(37px, 11.5vw, 46px) !important;
+    max-width: 46px !important;
+
+    height: auto !important;
+    aspect-ratio: 5 / 7;
+
+    flex: 0 0 clamp(37px, 11.5vw, 46px) !important;
+    flex-shrink: 0 !important;
+
+    padding: 3px !important;
+    border-radius: 5px !important;
+  }
+
+  .my-hand > .premium-card .card-inner {
+    width: 100%;
+    height: 100%;
+  }
+
+  /* Достоинства */
+  .my-hand > .premium-card .card-corner {
+    top: 4px;
+    left: 4px;
+  }
+
+  .my-hand > .premium-card .card-corner strong {
+    font-size: 12px !important;
+    font-weight: 900;
+  }
+
+  .my-hand > .premium-card .card-corner span {
+    font-size: 9px !important;
+  }
+
+  .my-hand > .premium-card .card-corner.bottom {
+    top: auto;
+    left: auto;
+    right: 4px;
+    bottom: 4px;
+  }
+
+  /* Центральные масти */
+  .my-hand > .premium-card .card-main-suit {
+    font-size: 27px !important;
+  }
+
+  /* Очки под картами */
+  .my-hand-score {
+    flex: 1 0 100%;
+    width: 100%;
+    justify-content: center;
+    flex-direction: row;
+    gap: 7px;
+    margin-top: 4px;
+  }
+
+  .my-hand-score strong {
+    font-size: 18px !important;
+  }
+}
